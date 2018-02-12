@@ -31,7 +31,7 @@ Use the following command to reload your captcha account:
 
 ***
 
-Both <COIN> and <AMOUNT> are optional parameters that can be set using the --coin/-c and --amount options.
+Both /<COIN/> and /<AMOUNT/> are optional parameters that can be set using the --coin/-c and --amount options.
 
 ## Using more advanced features
 In order to access more advanced features such as setting/changing the anti-captcha account in your installation, you can do so by creating a new captcha-manager instance.

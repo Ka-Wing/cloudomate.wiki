@@ -43,7 +43,6 @@ In order to gain acces to an instance of the cloudomate captcha-account-manager 
 </br>
 From here on instance of the cloudomate captcha-manager can be created as follows:
 
-</br>
 `#create an instance of the captcha account manager`</br>
 `ca_manager = captchaAccountManager()`
 

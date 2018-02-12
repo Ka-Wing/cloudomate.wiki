@@ -48,4 +48,8 @@ You can use your own private key by giving it as aparameter when creating an Eth
 
 You can use your own access link to an ethereum node as follows:
 
+` your_key=<key>`<br>
+`your_eth_provider=<provider>`<br>
+`ethWallet = EthereumWallet(private_key=your_key,eth_provider=your_eth_provider)`<br>
+
 You can change Gas price and Gas number (100 000 by default)

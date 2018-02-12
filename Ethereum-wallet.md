@@ -29,13 +29,22 @@ To create an instance of these objects first make sure you import the correct ut
 `from cloudomate import ethereum_wallet as E_wallet_util`<br>
 `from cloudomate.ethereum_wallet import Wallet as EthereumWallet`
 <br>
+
 You can convert ETH to a numerous amount of other currencies including dollars see the a more user friendly price as follows:
+
 Example getting price of 1 US dollar in ETH: <br>
 `ethereum_price = E_wallet_util.get_rate("USD")`<br>
 Example get the price of X ETHER in US Dollars: <br>
 `E_wallet_util.get_price(amount,"USD")`<br>
+<br>
+You can also check what the current average transaction fee for ETH purchases is as follows:<br>
+`avg_fee = E_wallet_util.get_network_fee()`<br>
+The Fee returned in the above example is in Gwei (see for more info on)
 
-You can use your own private key as follows:
+You can use your own private key by giving it as aparameter when creating an EthereumWallet instance:<br>
+`key = '212X123124'`<br>
+`ethWallet = EthereumWallet(private_key=key)`
+
 
 You can use your own access link to an ethereum node as follows:
 

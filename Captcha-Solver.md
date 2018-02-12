@@ -16,9 +16,21 @@ Use the folllowing command to view the balance of your current captcha account:
 ***
 
 Use this command to view account details:
+
+***
+
 `cloudomate captcha-manager view-account`
+
+***
+
 Use the following command to reload your captcha account:
+
+***
+
 `cloudomate captcha-manager reload --coin <COIN> --amount <AMOUNT>`
+
+***
+
 Both <COIN> and <AMOUNT> are optional parameters that can be set using the --coin/-c and --amount options.
 
 ## Using more advanced features

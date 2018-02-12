@@ -5,4 +5,4 @@ The Ethereum wallet can be quite useful in case of doing small purchases without
 
 
 
-## Accessing more advanced features
+## Accessing more advanced functions

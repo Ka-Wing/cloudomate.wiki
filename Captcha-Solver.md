@@ -75,7 +75,7 @@ Optionally you can also do this by using the captchaAccountManager to retrieve a
 Once you have created an instance with a working APIkey, you can go ahead and solve a simple captcha image in seconds.
 You can find a solution to a capthca image specifying the path to the captcha-image you wish tosolve and then feeding it to the olve_captcha_text_case_sensitive function, as follows:<br>
 <br>
-`solution = captcha_solver.solve_captcha_text_case_sensitive(path_to_image_filr)`
+`solution = captcha_solver.solve_captcha_text_case_sensitive(path_to_image_file)`
 <br>
 ## Solving google ReCaptcha's
 Google ReCaptcha's can be solved as followed when scraping a website:

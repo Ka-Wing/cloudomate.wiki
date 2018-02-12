@@ -29,3 +29,11 @@ You can also add a custom text to the notification message. Say for example an e
 `extra_custom_message = "Hello this is some extra text to append to notification"`
 `notifier.setBotExtraNotification(extra_custom_message)`<br>
 `notifier.sendNotificationEmail(self,from_email = None,to_email = None)`<br>
+
+## Important notes
+Some Isps block standard smtp ports or sometimes even all outgoing smtp traffic. Some VPN services will also block smtp traffic in order to prevent spamming. So in order to be sure the email from the status notifier are sent make sure of the following:
+* Any aquired VPN services are off
+* Your ISP does not block smtp traffic 
+
+### Ways to bypass smtp traffic monitoring
+Ussually if an ISP or VPN server is blocking standard smtp ports, you can simply bypass this by using a different port that is always open on the server trough which traffic is currently being routed. However we do not recommend this as this is not a general solution due to the fact that this would not bypass a VPN service or ISP that is blocking smtp traffic all together. Hence when switching to a vpn or connecting to a different network could have a different set of rules.

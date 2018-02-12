@@ -1,4 +1,4 @@
-#Torguard VPN
+# Torguard VPN
 
 ## Command line usage
 

@@ -73,10 +73,11 @@ Optionally also import the captchaAccountManager for retrieving a valid api-key<
 <br>
 You can create an instance of the reCaptchaSolver, and solve a simple ReCaptcha as follows:
 <br>
-`captcha_solver = reCaptchaSolver(c_manager_.get_api_key())`<br>
+`captcha_solver = reCaptchaSolver(APIkey)`<br>
 <br>
 Optionally you can also do this by using the captchaAccountManager to retrieve a valid API-key:<br>
 `c_manager_ = captchaAccountManager()`<br>
 `captcha_solver = reCaptchaSolver(c_manager_.get_api_key())`<br>
+You can find a solution to a reCaptcha by using the solveGoogleReCaptcha function.<br>
 `solution = captcha_solver.solveGoogleReCaptcha(website-url, datasite_key)`<br>
 <br>

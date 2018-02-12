@@ -44,6 +44,7 @@ In order to gain acces to an instance of the cloudomate captcha-account-manager 
 From here on instance of the cloudomate captcha-manager can be created as follows:
 
 `#create an instance of the captcha account manager`</br>
+</br>
 `ca_manager = captchaAccountManager()`
 
 `#set the api key to be used (in case API-key was changed for account)`</br>

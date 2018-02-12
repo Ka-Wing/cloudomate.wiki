@@ -54,9 +54,21 @@ From here on instance of the cloudomate captcha-manager can be created as follow
 `ca_manager.set_captcha_api_account(self,APIKey,username,password)`
 
 ***
+For more info have a look at the captcha_account_manager.py in cloudomate/util
 
 ## Solving image-captcha's 
 Image- captcha's can be solved as followed when scraping a website:
+First make sure you import the correct utility:
+<br>
+`from cloudomate.util.recaptchasolver import reCaptchaSolver`<br>
+'from cloudomate.util.captcha_account_manager import captchaAccountManager'
+<br>
+You can create an instance of the reCaptchaSolver, and solve a simple ReCaptcha as follows:
+'c_manager_ = captchaAccountManager()'<br>
+'captcha_solver = reCaptchaSolver(c_manager_.get_api_key())'<br>
+'solution = captcha_solver.solveGoogleReCaptcha(website-url, datasite_key)'<br>
+
+In the above example we use the `captchaAccountManager` to retrieve a valid api key. Ofcourse you can also provide your own API-KEY without using the captchaAccountManager (Altough it is reccommended for cloudomate based applications).
 
 ## Solving google ReCaptcha's
 Google ReCaptcha's can be solved as followed when scraping a website:

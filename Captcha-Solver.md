@@ -46,9 +46,11 @@ From here on instance of the cloudomate captcha-manager can be created as follow
 ***
 `ca_manager = captchaAccountManager()`
 
-`ca_manager.set_api_key(key) #set the api key to be used (in case API-key was changed for account)`
+`#set the api key to be used (in case API-key was changed for account)`</br>
+`ca_manager.set_api_key(key)`
 
-`ca_manager.set_captcha_api_account(self,APIKey,username,password) #set the web-account,and account key`
+`#set the web-account,and account key`</br>
+`ca_manager.set_captcha_api_account(self,APIKey,username,password)`
 
 ***
 

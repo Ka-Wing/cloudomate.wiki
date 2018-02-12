@@ -61,12 +61,14 @@ Image- captcha's can be solved as followed when scraping a website:
 First make sure you import the correct utility:
 <br>
 `from cloudomate.util.recaptchasolver import reCaptchaSolver`<br>
-'from cloudomate.util.captcha_account_manager import captchaAccountManager'
+`from cloudomate.util.captcha_account_manager import captchaAccountManager`
 <br>
 You can create an instance of the reCaptchaSolver, and solve a simple ReCaptcha as follows:
-'c_manager_ = captchaAccountManager()'<br>
-'captcha_solver = reCaptchaSolver(c_manager_.get_api_key())'<br>
-'solution = captcha_solver.solveGoogleReCaptcha(website-url, datasite_key)'<br>
+<br>
+`c_manager_ = captchaAccountManager()`<br>
+`captcha_solver = reCaptchaSolver(c_manager_.get_api_key())`<br>
+`solution = captcha_solver.solveGoogleReCaptcha(website-url, datasite_key)`<br>
+<br>
 
 In the above example we use the `captchaAccountManager` to retrieve a valid api key. Ofcourse you can also provide your own API-KEY without using the captchaAccountManager (Altough it is reccommended for cloudomate based applications).
 

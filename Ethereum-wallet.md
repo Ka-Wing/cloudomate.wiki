@@ -24,6 +24,8 @@ Use this command to get the average gas price (in Gwei) of the Ethereum network 
 
 ## Accessing more advanced functions
 
+You can convert ETH to a numerous amount of other currencies including dollars see the a more user friendly price 
+
 You can use your own private key
 
 You can use your own access link to an ethereum node

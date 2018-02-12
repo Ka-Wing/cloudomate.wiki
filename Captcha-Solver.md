@@ -8,7 +8,13 @@ Cloudomate Features that depend on the captcha-solver:
 
 ## Command line usage
 Use the folllowing command to view the balance of your current captcha account:
+
+***
+
 `cloudomate captcha-manager get-balance`
+
+***
+
 Use this command to view account details:
 `cloudomate captcha-manager view-account`
 Use the following command to reload your captcha account:

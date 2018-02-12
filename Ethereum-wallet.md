@@ -23,11 +23,15 @@ Use this command to get the average gas price (in Gwei) of the Ethereum network 
     cloudomate wallet ethereum getfees             
 
 ## Accessing more advanced functions
+More advanced functions can be accessed by using instances of the EthereumWallet and its utilities.
+To create an instance of these objects first make sure you import the correct utilities:
+<br>
+`from cloudomate.`
+<br>
+You can convert ETH to a numerous amount of other currencies including dollars see the a more user friendly price as follows:
 
-You can convert ETH to a numerous amount of other currencies including dollars see the a more user friendly price 
+You can use your own private key as follows:
 
-You can use your own private key
-
-You can use your own access link to an ethereum node
+You can use your own access link to an ethereum node as follows:
 
 You can change Gas price and Gas number (100 000 by default)

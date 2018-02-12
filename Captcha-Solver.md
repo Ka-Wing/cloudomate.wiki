@@ -58,7 +58,25 @@ For more info have a look at the captcha_account_manager.py in cloudomate/util
 
 ## Solving image-captcha's 
 Image- captcha's can be solved as followed when scraping a website:
+First make sure you import the correct utility:
+<br>
+`from cloudomate.util.captchasolver import CaptchaSolver`<br>
 
+Optionally also import the captchaAccountManager for retrieving a valid api-key<br>
+`from cloudomate.util.captcha_account_manager import captchaAccountManager`
+<br>
+You can create an instance of the CaptchaSolver as follows:
+<br>
+`captcha_solver = CaptchaSolver(APIkey)`<br>
+<br>
+Optionally you can also do this by using the captchaAccountManager to retrieve a valid API-key:<br>
+`c_manager_ = captchaAccountManager()`<br>
+`captcha_solver = CaptchaSolver(c_manager_.get_api_key())`<br>
+Once you have created an instance with a working APIkey, you can go ahead and solve a simple captcha image in seconds.
+You can find a solution to a capthca image specifying the path to the captcha-image you wish tosolve and then feeding it to the olve_captcha_text_case_sensitive function, as follows:<br>
+<br>
+`solution = captcha_solver.solve_captcha_text_case_sensitive(path_to_image_filr)`
+<br>
 ## Solving google ReCaptcha's
 Google ReCaptcha's can be solved as followed when scraping a website:
 First make sure you import the correct utility:

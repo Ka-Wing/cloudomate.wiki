@@ -3,8 +3,8 @@ Some of the cloudomate features are heavily dependent on its captcha-solving mec
 
 Cloudomate Features that depend on the captcha-solver:
 
-* Ethereum wallet (required for solving Google ReCaptcha on infura page)
-* Mullvad VPN pruchase (Required for image-captcha on mullvad account page)
+* Ethereum wallet (uses solver for solving Google ReCaptcha on infura page)
+* Mullvad VPN pruchase (uses solver for image-captcha on mullvad account page)
 
 ## Command line usage
 

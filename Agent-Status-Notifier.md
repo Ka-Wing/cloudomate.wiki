@@ -20,8 +20,11 @@ To view the wheter the status notifier is active or not, use the following comma
 In order to use the notifier in code, make sure you first import the correct utility from the clousomate package as follows:
 `from cloudomate.util.agent_notification_manager import AgentNotificationManager`<br>
  
-Once you have imported the correct utilities you can create an instance and send a notification as follows:
+Once you have imported the correct utilities you can create an instance and send a notification as follows:<br>
 `notifier = AgentNotificationManager()`<br>
-`sendNotificationEmail(self,from_email = None,to_email = None)`<br>
-All parameters for the sendNotificationEmail() method are optional. The parameter `from_email` specifies the email that the notifier is to spoof and is not very relevant (we suggest you leave this as is). The parameter `to_email` can be used to specify the email to which the notification should be sent (recipient).<br>
-You can also add a custom text to the notification message. Say for example an error 
+`notifier.sendNotificationEmail(self,from_email = None,to_email = None)`<br>
+All parameters for the `sendNotificationEmail()` method are optional. The parameter `from_email` specifies the email that the notifier is to spoof and is not very relevant (we suggest you leave this as is). The parameter `to_email` can be used to specify the email to which the notification should be sent (recipient).<br>
+You can also add a custom text to the notification message. Say for example an error or an extra update:<br>
+`notifier = AgentNotificationManager()`<br>
+``<br>
+`notifier.sendNotificationEmail(self,from_email = None,to_email = None)`<br>

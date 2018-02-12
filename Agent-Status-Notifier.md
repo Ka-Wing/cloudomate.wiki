@@ -26,5 +26,6 @@ Once you have imported the correct utilities you can create an instance and send
 All parameters for the `sendNotificationEmail()` method are optional. The parameter `from_email` specifies the email that the notifier is to spoof and is not very relevant (we suggest you leave this as is). The parameter `to_email` can be used to specify the email to which the notification should be sent (recipient).<br>
 You can also add a custom text to the notification message. Say for example an error or an extra update:<br>
 `notifier = AgentNotificationManager()`<br>
-``<br>
+`extra_custom_message = "Hello this is some extra text to append to notification"`
+`notifier.setBotExtraNotification(extra_custom_message)`<br>
 `notifier.sendNotificationEmail(self,from_email = None,to_email = None)`<br>

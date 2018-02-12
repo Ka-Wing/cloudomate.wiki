@@ -34,8 +34,21 @@ Use the following command to reload your captcha account:
 Both `<COIN>` and `<AMOUNT>` are optional parameters that can be specified using the `--coin/-c` and `--amount` options. Please note that currently only BITCOIN is supported for this feature. If `--coin/-c` is omitted it will be be set to a standard value of 10 US Dollars. And `--coin/-c` is set to BTC.
 
 ## Using more advanced features
-In order to access more advanced features such as setting/changing the anti-captcha account in your installation, you can do so by using the captcha-manager utility directly. An instance of the cloudomate captcha-manager can be created as follows:
+In order to access more advanced features such as setting/changing the anti-captcha account in your installation, you can do so by using the captcha-manager utility directly. 
+
+## Setting the Account
+In order to gain acces to an instance of the cloudomate captcha-account-manager you must first import the correct package:
 
 ***
-`from cloudomate.util.captcha_manager import captchaManager`
+`from cloudomate.util.captcha_account_manager import captchaAccountManager`
 ***
+From here on instance of the cloudomate captcha-manager can be created as follows:
+***
+`ca_manager = captchaAccountManager()`
+`ca_manager.set_api_key(key) #set the api key to be used (in case API-key was changed for account)`
+`ca_manager.set_captcha_api_account(self,APIKey,username,password) #set the web-account,and account key `
+***
+
+##Solving image-captcha's 
+
+##Solving google ReCaptcha's

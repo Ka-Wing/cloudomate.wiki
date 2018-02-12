@@ -8,4 +8,4 @@ Cloudomate Features that depend on the captcha-solver:
 
 ## Command line usage
 
-## Using the cloudomate captcha manger utility
+## Using more advanced features

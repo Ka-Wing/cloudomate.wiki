@@ -44,9 +44,12 @@ In order to gain acces to an instance of the cloudomate captcha-account-manager 
 ***
 From here on instance of the cloudomate captcha-manager can be created as follows:
 ***
-`ca_manager = captchaAccountManager()`\n
-`ca_manager.set_api_key(key) #set the api key to be used (in case API-key was changed for account)`\n
-`ca_manager.set_captcha_api_account(self,APIKey,username,password) #set the web-account,and account key`\n
+`ca_manager = captchaAccountManager()`
+
+`ca_manager.set_api_key(key) #set the api key to be used (in case API-key was changed for account)`
+
+`ca_manager.set_captcha_api_account(self,APIKey,username,password) #set the web-account,and account key`
+
 ***
 
 ## Solving image-captcha's 

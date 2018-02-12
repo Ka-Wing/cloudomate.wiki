@@ -3,6 +3,10 @@ The Ethereum wallet can be quite useful in case of doing small purchases or when
 The script can also create it's own private key and store it in a file (in ~/.config/ethereum_wallet_id.cfg) and it can give you access to an Infura remote node. You can use mainnet or testnet(Ropsten) for the transactions. 
 ## Command line Usage
 
+    cloudomate wallet ethereum getbalance          #Get balance of the wallet.
+    cloudomate wallet ethereum getaddress          #Get public address of the wallet.
+    cloudomate wallet ethereum getprivatekey       #Get private key of the wallet.
+    cloudomate wallet ethereum getfees             #Get average fees of the Ethereum network (for mainnet).
 
 
 ## Accessing more advanced functions

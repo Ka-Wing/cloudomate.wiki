@@ -7,5 +7,7 @@ Cloudomate Features that depend on the captcha-solver:
 * Mullvad VPN pruchase (uses solver for image-captcha on mullvad account page)
 
 ## Command line usage
+Use the folllowing command to see view the balance of your captcha account
+`cloudomate captcha-manager get-balance`
 
 ## Using more advanced features

@@ -35,5 +35,5 @@ Some Isps block standard smtp ports or sometimes even all outgoing smtp traffic.
 * Any aquired VPN services are off
 * Your ISP does not block smtp traffic 
 
-### Ways to bypass smtp traffic monitoring
+### Using different ports
 Ussually if an ISP or VPN server is blocking standard smtp ports, you can simply bypass this by using a different port that is always open on the server trough which traffic is currently being routed. However we do not recommend this as this is not a general solution due to the fact that this would not bypass a VPN service or ISP that is blocking smtp traffic all together. Hence when switching to a vpn or connecting to a different network could have a different set of rules.

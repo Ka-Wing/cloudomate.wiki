@@ -1,5 +1,5 @@
 # Captcha Solver
-Some of the cloudomate features are heavily dependent on its captcha-solving mechanism. Hence for this reason it comes with an up to date anti-captcha account for initial use. This account is stored in the captcha_acount.cfg file, and can be modified using the captcha account manager.
+Some of the cloudomate features are heavily dependent on its captcha-solving mechanism. Hence for this reason it comes with an up to date anti-captcha account for initial use. This account is stored in the captcha_acount.cfg file, and can be modified using the captcha account manager. When setup.y is run, a copy of this file is copied to ~/.config which is used by the captcha-account-manager. Note: Please do not modify captcha_acount.cfg directly but use the captcha-account-manager for this.
 
 Cloudomate Features that depend on the captcha-solver:
 
@@ -38,12 +38,13 @@ In order to access more advanced features such as setting/changing the anti-capt
 
 ## Setting the Account
 In order to gain acces to an instance of the cloudomate captcha-account-manager you must first import the correct package:
-
-***
+</br>
 `from cloudomate.util.captcha_account_manager import captchaAccountManager`
-***
+</br>
 From here on instance of the cloudomate captcha-manager can be created as follows:
-***
+
+</br>
+`#create an instance of the captcha account manager`</br>
 `ca_manager = captchaAccountManager()`
 
 `#set the api key to be used (in case API-key was changed for account)`</br>
@@ -55,5 +56,7 @@ From here on instance of the cloudomate captcha-manager can be created as follow
 ***
 
 ## Solving image-captcha's 
+Image- captcha's can be solved as followed when scraping a website:
 
 ## Solving google ReCaptcha's
+Google ReCaptcha's can be solved as followed when scraping a website:
